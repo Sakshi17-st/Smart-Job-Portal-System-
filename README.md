@@ -4,13 +4,13 @@ Smart Job Portal System
 The Smart Job Portal System is a web-based platform designed to connect job seekers and recruiters efficiently. It allows users to search for jobs, apply online, and track applications, while recruiters can post jobs and manage candidates. The system simplifies the hiring process using a structured and user-friendly interface.
 
  Key Features
-👤 User registration and login (Job Seeker & Recruiter)
-🔍 Job search and filtering system
-📝 Apply for jobs online
-🏢 Recruiter job posting and management
-📊 Application tracking system
-📂 Separate dashboards for users and recruiters
-🔐 Secure authentication system
+ User registration and login (Job Seeker & Recruiter)
+ Job search and filtering system
+ Apply for jobs online
+ Recruiter job posting and management
+ Application tracking system
+ Separate dashboards for users and recruiters
+ Secure authentication system
 
 🛠️ Tech Stack
 
@@ -48,12 +48,12 @@ SMART_JOB_PORTAL_SYSTEM/
 │   ├── index.html
 │   ├── style.css
 │   ├── script.js
-│
+
 ├── backend/
 │   ├── server.js / app.py / index.php
 │   ├── routes/
 │   ├── controllers/
-│
+
 ├── database/
 │   ├── schema.sql
 │
@@ -83,5 +83,5 @@ Internship portals
 📄 Resume upload feature
 🌐 Live deployment
 
-👨‍💻 Author
+ Author
 Sakshi Thorat
